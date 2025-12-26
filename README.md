@@ -138,6 +138,6 @@ UPLOAD_DIRECTORY = uploads
 
 🧑‍💻 Author
 
-Yash Tyagi
+Yash Tyagi and Kunal Tyagi
 Final Year B.Tech (CSE)
 Full-Stack Developer | Data Science & AI Enthusiast
